@@ -4,8 +4,13 @@
   "version": "v1.46.3",
   "commit_sha": "6d218cca63a6249035b9f3b52765ee501cf88b20",
   "url": "https://github.com/upptime/uptime-monitor",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/upptime/uptime-monitor/v1.46.3/sha256-4592ed7a905b9f8474e183af29e8807e9d0b5a1f2ec2f3bad077a1c551752af3.tar.gz",
+    "sha256": "4592ed7a905b9f8474e183af29e8807e9d0b5a1f2ec2f3bad077a1c551752af3",
+    "size_bytes": 13827648
+  }
 }
