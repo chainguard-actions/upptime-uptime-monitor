@@ -34,6 +34,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.46.3 | [`v1.46.3`](https://github.com/chainguard-actions/upptime-uptime-monitor/tree/v1.46.3) | [`6d218cc`](https://github.com/upptime/uptime-monitor/commit/6d218cca63a6249035b9f3b52765ee501cf88b20) | [`HARDENING.md`](https://github.com/chainguard-actions/upptime-uptime-monitor/blob/v1.46.3/HARDENING.md) |
 | v1.46.4 | [`v1.46.4`](https://github.com/chainguard-actions/upptime-uptime-monitor/tree/v1.46.4) | [`fefca90`](https://github.com/upptime/uptime-monitor/commit/fefca90fa2ccfc66ca39a11f40dcc90236da05ac) | — |
 | v1.46.5 | [`v1.46.5`](https://github.com/chainguard-actions/upptime-uptime-monitor/tree/v1.46.5) | [`74f0683`](https://github.com/upptime/uptime-monitor/commit/74f0683383384927e064d76a5f21f340d6af36fc) | [`HARDENING.md`](https://github.com/chainguard-actions/upptime-uptime-monitor/blob/v1.46.5/HARDENING.md) |
+| v1.46.6 | [`v1.46.6`](https://github.com/chainguard-actions/upptime-uptime-monitor/tree/v1.46.6) | [`c972acf`](https://github.com/upptime/uptime-monitor/commit/c972acfbb59aa9d57336aba74fe40db63e4c630a) | [`HARDENING.md`](https://github.com/chainguard-actions/upptime-uptime-monitor/blob/v1.46.6/HARDENING.md) |
 
 ## Privacy
 
